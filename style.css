@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #fff0f3; color: #333; }
+.navbar { display: flex; justify-content: space-between; align-items: center; background: #ff758f; color: #fff; padding: 12px 24px; box-shadow: 0 2px 4px rgba(255, 117, 143, 0.2); }
+.navbar .brand { font-weight: bold; font-size: 18px; }
+.navbar a { color: #fff; text-decoration: none; margin-left: 16px; }
+.navbar a:hover { text-decoration: underline; }
+.wrap { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+h1, h2 { margin-top: 0; color: #a71e3a; }
+.card { background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 2px 8px rgba(255, 117, 143, 0.15); margin-bottom: 16px; border: 1px solid #ffccd5; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; }
+th, td { padding: 10px 12px; border-bottom: 1px solid #ffccd5; text-align: left; font-size: 14px; }
+th { background: #ffccd5; color: #800f2f; }
+.right { text-align: right; }
+input, select { padding: 8px; border: 1px solid #ffb3c6; border-radius: 6px; width: 100%; outline: none; }
+input:focus, select:focus { border-color: #ff758f; box-shadow: 0 0 5px rgba(255, 117, 143, 0.3); }
+label { display: block; margin: 10px 0 4px; font-weight: bold; font-size: 14px; color: #a71e3a; }
+.btn { display: inline-block; padding: 8px 14px; border: 0; border-radius: 6px; background: #ff758f; color: #fff; cursor: pointer; font-size: 14px; width: auto; font-weight: bold; }
+.btn:hover { background: #ff4d6d; }
+.btn.hijau { background: #ffb703; color: #fff; } 
+.btn.hijau:hover { background: #fb8500; }
+.btn.merah { background: #d9534f; }
+.btn.abu { background: #a69cac; }
+.btn.kecil { padding: 4px 10px; font-size: 13px; }
+.alert { padding: 10px 14px; border-radius: 6px; margin-bottom: 14px; }
+.alert.error { background: #fde8e8; color: #a94442; border: 1px solid #f5c6cb; }
+.alert.sukses { background: #e8f5e9; color: #2e7d32; border: 1px solid #c8e6c9; }
+.pos { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; }
+.Badge { padding: 3px 8px; border-radius: 12px; font-size: 12px; background: #ffccd5; color: #a71e3a; font-weight: bold; }
+.Badge.habis { background: #fde8e8; color: #a94442; }
+.paging a { display: inline-block; padding: 6px 10px; margin: 2px; background: #fff; border: 1px solid #ffb3c6; text-decoration: none; color: #ff758f; border-radius: 6px; }
+.paging a.aktif { background: #ff758f; color: #fff; }
+.baris-form { display: flex; gap: 6px; align-items: center; }
